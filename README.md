@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Sule Malik 👋
 
-<!--
-**Malik825/Malik825** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Product-minded Software Engineer building useful digital products and web applications.**
 
-Here are some ideas to get you started:
+I work primarily with **React, Next.js, TypeScript, and Angular**, turning ideas and designs into responsive, reliable, and maintainable applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working across the product development process — from building user interfaces and integrating APIs to managing application state, improving performance, and refining user experiences.
+
+### What I work with
+
+- **Frontend:** React, Next.js, Angular, TypeScript, JavaScript, Tailwind CSS
+- **State & Data:** Redux Toolkit, Zustand, TanStack Query
+- **Backend & APIs:** Node.js, Supabase, PostgreSQL, REST APIs
+- **Tools:** Git, GitHub, Vercel, Figma
+
+### What I'm focused on
+
+- Building scalable web applications and SaaS products
+- Improving my understanding of software architecture and system design
+- Exploring modern React patterns and advanced TypeScript
+- Learning better approaches to performance and user experience
+- Exploring AI-assisted software development
+
+### Find me around the web
+
+- **Website:** [sulemalik.com](https://www.sulemalik.com)
+- **LinkedIn:** [Sule Malik](https://www.linkedin.com/in/sule-malik)
+- **DEV Community:** [@sulemalik](https://dev.to/sulemalik)
+- **GitHub:** [@Malik825](https://github.com/Malik825)
+
+---
+
+*Always learning, building, and improving.*
